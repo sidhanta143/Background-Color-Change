@@ -1,0 +1,29 @@
+
+#start{
+    margin-left: 45%;
+    margin-top: 5%;
+    gap: 20px;
+    height: 40px;
+    width: 90px;
+    border-radius: 3px;
+    
+}
+#start:hover{
+    padding: 5px;
+    padding-top: 0.1px;
+}
+
+#stop{
+    margin-left: 45%;
+    margin-top: 5%;
+    gap: 20px;
+    height: 40px;
+    width: 90px;
+    border-radius: 3px;
+    box-shadow: 0 0 0.5px;
+    
+}
+#stop:hover{
+    padding: 5px;
+    padding-top: 0.1px;
+}
